@@ -3,7 +3,7 @@ Welcome to the cFramework wiki!
 cfFramework is a CFML MVC Framework 
 
 
-## LICENCE
+### LICENCE
 
 Copyright (c) 2016, Jerome Lepage (j@cfm.io)
 
