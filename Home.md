@@ -2,6 +2,19 @@ Welcome to the cFramework wiki!
 
 cfFramework is a CFML MVC Framework 
 
+## Why cfFramework ?
+
+cfFramework is MVC framework build on my experiences of others frameworks.
+Not that the others frameworks are bad or not smartly writed, but doesn't fit totaly with my point of view.
+
+Headlines of cfFramework :
+* The framework has to be clear, simple, easy to use without days of training.
+* Almost all framework should be object oriented (OOP)
+* Almost all framework should be overwriteable by inheritance or implementation
+* Framework as defaults values, but users (aka developpers) can choose to overwrite them with theyr own point of view.
+* A MVC Framework is not a ORM engine.
+* Framework has not to be a end-user box 
+
 
 ### LICENCE
 
