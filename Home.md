@@ -1,14 +1,14 @@
 Welcome to the cFramework wiki!
 cfFramework is a CFML MVC Framework 
 
-   
+.
 
 ## Why cfFramework ?
 
 cfFramework is MVC framework build on my experiences of others frameworks.
 Not that the others frameworks are bad or not smartly writed, but doesn't fit totaly with my point of view.
 
- 
+.
 
 Headlines of cfFramework :
 
