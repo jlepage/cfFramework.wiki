@@ -7,6 +7,7 @@ cfFramework is a CFML MVC Framework
 
 cfFramework is MVC framework build on my experiences of others frameworks.
 Not that the others frameworks are bad or not smartly writed, but doesn't fit totaly with my point of view.
+As I use/try some framework (and I don't have reinvented the wheel), you will certainly see some "influences" from others (particulary [[Fw/1](http://framework-one.github.io/)] from Sean Corfield.
 
 .
 
