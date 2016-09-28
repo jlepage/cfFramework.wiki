@@ -24,3 +24,4 @@
 
 * Implement cache features
 * Parameters set by context 
+* Plugin feature ?!?
