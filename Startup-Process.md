@@ -1,6 +1,6 @@
 
 
-# cfFramework Startup process
+## cfFramework Startup process
 
 When cfFramework start (or is reloaded), functions are called in a specific order.
 You can override this functions on your Application.cfc to configure more precisely your web app.   
@@ -28,3 +28,6 @@ By example, you can add a specific bean to your IOC.
 This function must be overrided on your Application.cfc.   
 It will configure your routes (~ url) to differents controllers.    
 
+### Reloading application
+You can always reload your application configuration by using argument "reload=true" on your URL.    
+Like : http://localhost/index.cfm?reload=true
