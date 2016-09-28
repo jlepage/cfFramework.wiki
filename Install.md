@@ -15,7 +15,7 @@ All files should be on base of your website.
     /base
         ... cfFrameworks files
     /controllers
-    /helpers*
+    /helpers (optionnal)
     /services
     /viewing
          /layouts
@@ -24,5 +24,12 @@ All files should be on base of your website.
      /Application.cfc
      /index.cfm
 
-* optionnal
-Edit Application.cfc with your specific configuration.
+### Configure and start your webservices
+
+That part depends on your hosting environnement, please refere to your cfml engine (Lucee, Railo or Coldfusion)
+
+### Test your installation
+
+You should see a cfFramework welcome page ;) 
+
+###  Edit Application.cfc with your specific configuration.
