@@ -28,7 +28,7 @@ test if nobody is logged
 
 .    
 
-## Rendering function
+## Rendering functions
 
 ### view(viewFile, args, layoutFile)
 return the rendering of viewFile with args, based on layoutfile.
@@ -40,3 +40,16 @@ Args is optionnal
 
 ### render(viewFile, args, layoutFile)
 Same as view function, but output is directly writed not returned by function.
+
+.    
+
+## Debug and others functions
+
+### getVersion()
+return the version of cfFramework
+
+### getCopyrights()
+return copyrihts of cfFramework 
+
+### getDebugPath()
+return an array of all path tested by router
