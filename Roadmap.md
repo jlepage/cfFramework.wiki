@@ -12,6 +12,7 @@
 ### Mid term TODO list
 
 * Add tests to validated changes and assure quality
+* Finish messages features
 
 ### Long term features
 
