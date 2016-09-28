@@ -1,5 +1,5 @@
 
-## Controlling function 
+## Main function 
 
 ### getContext()
 Get the current context of the request (see [Main concepts section](Main-concepts))
