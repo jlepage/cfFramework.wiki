@@ -9,15 +9,15 @@ You can also override default configuration in the same way.
 (TODO: add the list of parameters from default configuration)    
 
 
-## Environnements configuration
-An environnement is referering to your hosting environnements.   
+## Environments configuration
+An environment is referering to your hosting environments.   
 You surely want to configure once at all parameters whatever they are for development, test or production.   
 With cfFramework is easly to set up.   
-Remember that the environnement is only setup once at startup and never change (unless you'r reloading app).   
+Remember that the environment is only setup once at startup and never change (unless you'r reloading app).   
 
 
-### Define Environnements
-You must define a rule (or more) for detecting your environnement (by default is "debug"). 
+### Define Environments
+You must define a rule (or more) for detecting your environment (by default is "debug"). 
 
     addEnvRule( new base.conf.elements.SimpleEnvRule(hostname = 'localhost', name = 'debug') );
     addEnvRule( new base.conf.elements.SimpleEnvRule(ip = 'x.x.x.x', name = 'debug') );
@@ -26,8 +26,8 @@ Rules must be a implementation of "base.conf.elements.EnvRuleInterface", so you 
 SimpleEnvRule must be initiated with a name and a hostname or an ip.
 
 
-### Define Environnement Parameters
-You can easly set parameters for a specific environnement like this : 
+### Define Environment Parameters
+You can easly set parameters for a specific environment like this : 
 
     addParamByEnv('debug', 'myParameter', 'debugValue');
     addParamByEnv('prod', 'myParameter', 'productionValue');
