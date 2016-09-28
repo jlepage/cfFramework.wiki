@@ -16,6 +16,7 @@ All files should be on base of your website.
         ... cfFrameworks files
     /controllers
     /helpers (optionnal)
+    /model (very subjective, your objects model)
     /services
     /viewing
          /layouts
