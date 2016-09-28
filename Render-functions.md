@@ -7,9 +7,6 @@ get a Parameter from configuration
 ### getContext()
 get the current context from configuration
 
-### getBean(objectName)
-get an object throught the IOC subsystem
-
 ### getUrl(routeId, args)
 get and build an URL by routeID with args parameters on URL
 
@@ -50,6 +47,9 @@ return the version of cfFramework
 
 ### getCopyrights()
 return copyrihts of cfFramework 
+
+### getBean(objectName)
+get an object throught the IOC subsystem, should not be use on production (beurg!)
 
 ### getDebugPath()
 return an array of all path tested by router
