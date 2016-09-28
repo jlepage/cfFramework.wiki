@@ -34,7 +34,7 @@ You can easly set parameters for a specific environnement like this :
 
 Is pretty easy, isn't it ?
 
-## Contextes
+## Contexts
 A context is a name determined by some (http) resquest rules. So it will be redetected on every requests.
 
 ### Configure contexts
