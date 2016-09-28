@@ -1,0 +1,30 @@
+
+
+# cfFramework Startup process
+
+When cfFramework start (or is reloaded), functions are called in a specific order.
+You can override this functions on your Application.cfc to configure more precisely your web app.   
+This is a view of the startup process for a better understanding.   
+
+### setParams()
+This function has to be in your Application.cfc,   
+it will let you load your personnal configuration and override the defaults parameters.   
+
+### Config.loadParams()
+-- You can NOT override this part --   
+This will detect the name of the environnement, by the environnement rules you have setted previously.
+This will also set the configuration parameters setted by environnement
+(see [configuration section](Config) and [Main concepts section](Main-Concepts))
+
+### _configBeanFactory()
+-- You can not override this part for now --
+This will load the IOC subsystem (aka DI/1)
+
+### postConfigProcess()
+This function is called for IOC post loading configuration.
+By example, you can add a specific bean to your IOC.
+
+### setRoutes()
+This function must be overrided on your Application.cfc.   
+It will configure your routes (~ url) to differents controllers.
+
