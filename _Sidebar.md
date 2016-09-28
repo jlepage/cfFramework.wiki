@@ -1,7 +1,8 @@
-* [Home](Home)
-* [Install](Install)
-* [Configuration](Configuration)
-* [Main Concepts](Main-concepts)
+[Home](Home)    
+[Install](Install)   
 
-* [Roadmap of cfFramework](Roadmap)
-* [Feedbacks & troubles](Feedbacks-&-troubles)
+[Configuration](Configuration)   
+[Main Concepts](Main-concepts)   
+
+[Roadmap of cfFramework](Roadmap)   
+[Feedbacks & troubles](Feedbacks-&-troubles)   
