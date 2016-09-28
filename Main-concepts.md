@@ -70,4 +70,7 @@ You can call it from view or layout by
     widget('myWidget.cfm', {'arg2'= 'Value2'});
 
 ## Services
+Services are used to manipulate your objects model (througt or with DAO).   
+It's likely your public functions to your application API.   
+Remenber that services (like controllers and DAO) are singleton.
 
