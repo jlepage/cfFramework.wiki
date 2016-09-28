@@ -1,5 +1,5 @@
 
-## Main function 
+## Main functions
 
 ### getContext()
 Get the current context of the request (see [Main concepts section](Main-concepts))
@@ -19,7 +19,7 @@ Call IOC subsystem to get an object (bean, DAO or service)
 
 .    
 
-## Authentication
+## Authentication functions
 
 ### signInUser(login, password)
 Login a user througt user DAO implementation.
@@ -32,7 +32,7 @@ Redirect an anonymous user to sign-in page
 
 .    
 
-## Rendering and response
+## Rendering and response functions
 
 ### redirect(url, hard)
 Redirect the current request to another URL.
