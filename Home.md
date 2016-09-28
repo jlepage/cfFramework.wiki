@@ -1,7 +1,7 @@
 Welcome to the cFramework wiki!
 cfFramework is a CFML MVC Framework 
 
-.
+   
 
 ## Why cfFramework ?
 
