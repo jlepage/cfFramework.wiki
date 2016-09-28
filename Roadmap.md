@@ -1,2 +1,22 @@
 
-* Write this roadmap
+### Short term TODO List
+
+* Finish and maintain this roadmap :)
+* Complete WIKI
+* Test full compatibility on CFML engines since CF9.
+* Looking for sunlight
+
+### Mid term TODO list
+
+* Add tests to validated changes and assure quality
+
+### Long term features
+
+* RestFUL features
+* Possibility to change IOC's system
+* Add more documentation
+
+### "Not decided yet" features
+
+* Implement cache features
+* Parameters set by context 
