@@ -1,0 +1,42 @@
+
+## Main functions
+
+### get(paramName)
+get a Parameter from configuration
+
+### getContext()
+get the current context from configuration
+
+### getBean(objectName)
+get an object throught the IOC subsystem
+
+### getUrl(routeId, args)
+get and build an URL by routeID with args parameters on URL
+
+.    
+
+## User functions
+
+### getUser()
+get Current logged user (or false)
+
+### isLoggedIn()
+test if a user is logged on framework
+
+### isAnonymous()
+test if nobody is logged
+
+.    
+
+## Rendering function
+
+### view(viewFile, args, layoutFile)
+return the rendering of viewFile with args, based on layoutfile.
+Args and layoutfile arguments are optionnals.
+
+### widget(widgetFile, args)
+return the rendering of a widget with args.
+Args is optionnal
+
+### render(viewFile, args, layoutFile)
+Same as view function, but output is directly writed not returned by function.
