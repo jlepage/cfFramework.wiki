@@ -12,19 +12,19 @@ it will let you load your personnal configuration and override the defaults para
 
 ### Config.loadParams()
 -- You can NOT override this part --   
-This will detect the name of the environnement, by the environnement rules you have setted previously.
-This will also set the configuration parameters setted by environnement
-(see [configuration section](Config) and [Main concepts section](Main-Concepts))
+This will detect the name of the environnement, by the environnement rules you have setted previously.    
+This will also set the configuration parameters setted by environnement    
+(see [configuration section](Config) and [Main concepts section](Main-Concepts))    
 
 ### _configBeanFactory()
--- You can not override this part for now --
-This will load the IOC subsystem (aka DI/1)
+-- You can not override this part for now --     
+This will load the IOC subsystem (aka DI/1)    
 
 ### postConfigProcess()
-This function is called for IOC post loading configuration.
-By example, you can add a specific bean to your IOC.
+This function is called for IOC post loading configuration.    
+By example, you can add a specific bean to your IOC.     
 
 ### setRoutes()
 This function must be overrided on your Application.cfc.   
-It will configure your routes (~ url) to differents controllers.
+It will configure your routes (~ url) to differents controllers.    
 
