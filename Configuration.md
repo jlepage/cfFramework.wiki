@@ -46,3 +46,28 @@ SimpleContextRule expect a name and a hostname or an uri to work.
     addContextRule( new base.conf.elements.SimpleContextRule(hostname = 'cfw.local', name = 'short') );
 
 
+## Routes
+
+A route is an association of parameters to determine on an URI pattern, which function on which controller will respond to the request.
+
+You set a route by calling the addRoute() function of Router object.
+
+   getRouter().addRoute(id='home', route='/home', controller='DefaultCtrl', action='home');
+
+id: is the name of the route
+route: is the URI pattern. Parameters could be un URI with brackets (see sample below)
+controller: is your controller object (be in mind that it will be a singleton)
+action: is the callled function on your controller
+
+A parameter example : 
+
+   getRouter().addRoute(id='productView', route='/product/{id}', controller='ProductCtrl', action='viewObject');
+
+Which will call, on a /product/123 request,
+
+    ProductCtrl.viewObject({id= 123}); 
+
+On views you can create an URL by calling getURL function : 
+
+    getURL('productView', {id= 123});
+
