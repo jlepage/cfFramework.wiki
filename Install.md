@@ -32,4 +32,7 @@ That part depends on your hosting environnement, please refere to your cfml engi
 
 You should see a cfFramework welcome page ;) 
 
-###  Edit Application.cfc with your specific configuration.
+###  Edit Application.cfc 
+
+Edit your configuration for your application.
+See [Configuration section](Configuration) for more information.
