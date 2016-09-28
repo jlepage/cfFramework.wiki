@@ -5,8 +5,8 @@
 [Main Concepts](Main-concepts)   
 [Startup Process](Startup-Process)
 
-[Controllers functions](Controllers-functions)
-[Render functions](Render-functions)
+[Controllers functions](Controllers-functions)    
+[Render functions](Render-functions)    
 
 [Roadmap of cfFramework](Roadmap)   
 [Feedbacks & troubles](Feedbacks-&-troubles)   
