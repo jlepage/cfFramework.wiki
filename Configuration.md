@@ -52,7 +52,7 @@ A route is an association of parameters to determine on an URI pattern, which fu
 
 You set a route by calling the addRoute() function of Router object.
 
-   getRouter().addRoute(id='home', route='/home', controller='DefaultCtrl', action='home');
+    getRouter().addRoute(id='home', route='/home', controller='DefaultCtrl', action='home');
 
 id: is the name of the route
 route: is the URI pattern. Parameters could be un URI with brackets (see sample below)
