@@ -61,7 +61,7 @@ action: is the callled function on your controller
 
 A parameter example : 
 
-   getRouter().addRoute(id='productView', route='/product/{id}', controller='ProductCtrl', action='viewObject');
+    getRouter().addRoute(id='productView', route='/product/{id}', controller='ProductCtrl', action='viewObject');
 
 Which will call, on a /product/123 request,
 
