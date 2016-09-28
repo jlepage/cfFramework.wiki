@@ -5,15 +5,17 @@ That's the main object, the container of your application.
 Your Application.cfc will (or should) extend it.
 
 ### Config
+Config object contain :   
+* your parameters for your application.   
+* Your environnements rules and parameters
+* Your contexts rules
+* your routes
 
-Config contains your all your configurations.
-Your environnements rules and configuration
-Your contexts rules and your routes
+### Env (environment)
 
-### Env (environnement)
+A environment is a one or group of software environment with same configuration.    
+By example, you development configuration can be set as "debug environment" (in opposition of production).
 
-A environnement is a one or group of software environnement with same configuration.
-By example, you development configuration can be set as "debug environnement" (in opposition of production).
 
 ### Context
 
