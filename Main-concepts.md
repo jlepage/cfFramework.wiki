@@ -29,6 +29,11 @@ By example, we can decide to have different contexts based on domain names.
 
 
 ## Route
+A route is an association of parameters to determine on an URI pattern, which function on which controller will respond to the request.
+
+You set a route by calling the addRoute() function of Router object.
+
+    getRouter().addRoute(id='home', route='/home', controller='DefaultCtrl', action='home');
 
 ## Controllers
 A controller is the 'C' part of MVC design pattern.   
