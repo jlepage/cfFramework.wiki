@@ -1,6 +1,10 @@
 Welcome to the cFramework wiki!
 cfFramework is a CFML MVC Framework 
 
+
+# SEE A FULL LIVE PRESENTATION OF cfFramework at CFCAMP 2016 - October 20/21th ;)
+cFrameWork – presentation of a new CF framework, with questions about frameworks like “how to choose yours?”   
+https://www.cfcamp.org/sessions/cframework.html   
    
 
 ## Why cfFramework ?
