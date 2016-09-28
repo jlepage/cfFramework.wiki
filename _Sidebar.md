@@ -2,7 +2,7 @@
 
 * [Install](Install)
 * [Configuration](Configuration)
-* [Main Concepts](Basic's-concepts)
+* [Main Concepts](Main-concepts)
 
 * [Roadmap of cfFramework](Roadmap)
 * [Feedbacks & troubles](Feedbacks-&-troubles)
