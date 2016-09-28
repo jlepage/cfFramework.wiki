@@ -4,6 +4,7 @@
 * Finish and maintain this roadmap :)
 * Complete WIKI
 * Test full compatibility on CFML engines since CF9.
+* Correct my english
 * Looking for sunlight
 
 ### Mid term TODO list
