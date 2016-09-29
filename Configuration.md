@@ -7,6 +7,7 @@ In this purpose, you can define a parameter easly just by calling this function 
 
 You can also override default configuration in the same way.    
 (TODO: add the list of parameters from default configuration)    
+See [Default parameters section](Default-Parameters) for more informations     
 
 
 ## Environments configuration
