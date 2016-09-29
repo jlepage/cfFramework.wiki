@@ -2,6 +2,7 @@
 ### skipURLIndex = false
 If true, rewrite URL for skip the "index.cfm" part.
 
+.    
 
 ## Rendering Parameters 
 
@@ -14,6 +15,7 @@ Path for layouts files
 ### widgetsPath = '../viewing/widgets/'
 Path for widgets files
 
+.    
 
 ## Object name parameters
 
@@ -26,6 +28,7 @@ Default controller called when no controller is specified on route
 ### defaultControllerAction = 'defaultAction'
 Default action called when no action is specified on route
 
+.    
 
 ## Authentication
 
@@ -44,6 +47,7 @@ The User bean (must implements base.model.users.UserInterface)
 ### sessionProfilBean = 'Profil'
 The User Profil Bean (must implements base.model.users.ProfilInterface)
 
+.    
 
 ## IOC Parameter
 
