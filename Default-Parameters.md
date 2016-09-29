@@ -34,10 +34,13 @@ Path for widgets files
 Render object, Base.Render.cfc
 
 ### defaultController = 'DefaultCtrl'
-Default controller called when no controller is specified on route
+Default controller called when no controller is specified on route.    
+Or if no route match, defaultControllerAction function of defaultController is called.    
 
 ### defaultControllerAction = 'defaultAction'
-Default action called when no action is specified on route
+Default action called when no action is specified on route.    
+Or if no route match, defaultControllerAction function of defaultController is called.    
+
 
 .    
 
