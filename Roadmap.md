@@ -4,8 +4,8 @@
 * Finish and maintain this roadmap :)
 * Complete WIKI
 * Test full compatibility on CFML engines since CF9.
-* Move isMethod from Controller to HttpRequest
-* Finish the config of authentication (> sign in url page)
+* ~~Move isMethod from Controller to HttpRequest~~
+* ~~Finish the config of authentication (> sign in url page)~~
 * Correct my english
 * Looking for sunlight
 
