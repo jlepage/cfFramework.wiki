@@ -1,4 +1,16 @@
 
+This is default parameter set on cfFramework.
+
+###  parameter = defaultValue
+
+You can override the value on your Application.cfc with
+
+    addParam('parameter', 'value');
+
+
+# Defaut parameters
+
+
 ### skipURLIndex = false
 If true, rewrite URL for skip the "index.cfm" part.
 
