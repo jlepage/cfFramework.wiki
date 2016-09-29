@@ -1,0 +1,60 @@
+
+### skipURLIndex = false
+If true, rewrite URL for skip the "index.cfm" part.
+
+
+## Rendering Parameters 
+
+### viewsPath = '../viewing/views/
+Path for views files
+
+### layoutsPath = '../viewing/layouts/'
+Path for layouts files
+
+### widgetsPath = '../viewing/widgets/'
+Path for widgets files
+
+
+## Object name parameters
+
+### render = 'RenderBase'
+Render object, Base.Render.cfc
+
+### defaultController = 'DefaultCtrl'
+Default controller called when no controller is specified on route
+
+### defaultControllerAction = 'defaultAction'
+Default action called when no action is specified on route
+
+
+## Authentication
+
+### authentication = false
+Enable authentication part of cfFramework
+
+### loginURL = '/sign-in'
+Humm well, the login uri I guess
+
+### sessionUserDAO = 'UserDAO'
+The User DAO Object (must implements base.model.users.io.UserDAOInterface)
+
+### sessionUserBean = 'User'
+The User bean (must implements base.model.users.UserInterface)
+
+### sessionProfilBean = 'Profil'
+The User Profil Bean (must implements base.model.users.ProfilInterface)
+
+
+## IOC Parameter
+
+### beanFactory = 'base.ext.ioc'
+The IOC bean 
+
+### iocPath = '/base,/controllers,/helpers,/model,/services'
+The IOC search path
+
+### iocSingletonRegex = '(Render|Router|Queue|Ctrl|Controller|DAO|Gw|Gateway|Service|Srv|Factory|Helper|Singleton)$')
+The IOC Regex for determine singletons
+
+### iocExcludeArray = ['App.cfc', 'Config.cfc', 'AbstractController.cfc', 'AbstractService.cfc']
+The IOC Bean to exclude
