@@ -63,7 +63,7 @@ The User Profil Bean (must implements base.model.users.ProfilInterface)
 ## IOC Parameter
 
 ### beanFactory = 'base.ext.ioc'
-The IOC bean ([DI/1 of Sean Corfield](https://github.com/framework-one/di1) at this time)
+The IOC bean ([DI/1 writed by Sean Corfield](https://github.com/framework-one/di1) at this time)
 
 ### iocPath = '/base,/controllers,/helpers,/model,/services'
 The IOC search path
