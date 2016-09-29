@@ -1,12 +1,11 @@
-
-This is default parameter set on cfFramework.
-
+Syntax :
 ###  parameter = defaultValue
 
 You can override the value on your Application.cfc with
 
     addParam('parameter', 'value');
 
+see [Configuration section](Configuration) for more informations.
 
 # Defaut parameters
 
