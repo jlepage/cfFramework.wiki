@@ -6,9 +6,13 @@ When cfFramework start (or is reloaded), functions are called in a specific orde
 You can override this functions on your Application.cfc to configure more precisely your web app.   
 This is a view of the startup process for a better understanding.   
 
+### newConfigObject()
+-- Optional, this function let you override Config object by your own. --
+If you choose to have your own Config object, you have to overload this function to pass your object (instance) to the Application. Your object has to be extends Config object.
+
 ### setParams()
-This function has to be in your Application.cfc,   
-it will let you load your personnal configuration and override the defaults parameters.   
+-- This function has to be in your Application.cfc --    
+It will let you load your personnal configuration and override the defaults parameters.   
 
 ### Config.loadParams()
 -- You can NOT override this part --   
