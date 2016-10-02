@@ -11,7 +11,7 @@ This is a view of the startup process for a better understanding.
 If you choose to have your own Config object, you have to overload this function to pass your object (instance) to the Application. Your object has to be extends Config object.
 
 ### preConfigProcess() >= 0.10
--- Optionnal --    
+-- Optional --    
 This function is called BEFORE configuration process
 
 ### setParams()
@@ -25,7 +25,7 @@ This will also set the configuration parameters setted by environnement
 (see [configuration section](Config) and [Main concepts section](Main-Concepts))    
 
 ### preIOCLoadProcess() >= 0.10
--- Optionnal --    
+-- Optional --    
 This function is called BEFORE IOC load
 
 ### _configBeanFactory()
