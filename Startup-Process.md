@@ -37,7 +37,7 @@ This will load the IOC subsystem (aka DI/1)
 This function is called AFTER IOC load
 
 ### postConfigProcess()
--- Optional -- 
+-- Optional --    
 This function is called AFTER Configuration is loaded   
 By example, you can add a specific bean to your IOC. 
 
