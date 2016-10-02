@@ -10,7 +10,7 @@ This is a view of the startup process for a better understanding.
 -- Optional, this function let you override Config object by your own. --    
 If you choose to have your own Config object, you have to overload this function to pass your object (instance) to the Application. Your object has to be extends Config object.
 
-## preConfigProcess() >= 0.10
+### preConfigProcess() >= 0.10
 -- Optionnal --    
 This function is called BEFORE configuration process
 
@@ -24,7 +24,7 @@ This will detect the name of the environnement, by the environnement rules you h
 This will also set the configuration parameters setted by environnement    
 (see [configuration section](Config) and [Main concepts section](Main-Concepts))    
 
-## preIOCLoadProcess() >= 0.10
+### preIOCLoadProcess() >= 0.10
 -- Optionnal --    
 This function is called BEFORE IOC load
 
@@ -32,7 +32,7 @@ This function is called BEFORE IOC load
 -- You can not override this part for now --     
 This will load the IOC subsystem (aka DI/1)    
 
-## postIOCLoadProcess() >= 0.10
+### postIOCLoadProcess() >= 0.10
 -- Optional --    
 This function is called AFTER IOC load
 
