@@ -7,7 +7,7 @@ You can override this functions on your Application.cfc to configure more precis
 This is a view of the startup process for a better understanding.   
 
 ### newConfigObject()
--- Optional, this function let you override Config object by your own. --
+-- Optional, this function let you override Config object by your own. --    
 If you choose to have your own Config object, you have to overload this function to pass your object (instance) to the Application. Your object has to be extends Config object.
 
 ### setParams()
