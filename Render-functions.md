@@ -12,6 +12,17 @@ get and build an URL by routeID with args parameters on URL
 
 .    
 
+## Args object function
+
+### args.has(argumentName)
+Test if "argumentName" exists on arguments passed on render function by your controller
+
+### get(argumentName, defaultValue)
+get the argument passed on render function by your controller
+if not found, return defaultValue (defaultValue is an optionnal argument)
+
+.    
+
 ## User functions
 
 ### getUser()
