@@ -12,7 +12,7 @@ get and build an URL by routeID with args parameters on URL
 
 .    
 
-## Args object function
+## Args object functions
 
 ### args.has(argumentName)
 Test if "argumentName" exists on arguments passed on render function by your controller
