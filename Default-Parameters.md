@@ -17,13 +17,13 @@ If true, rewrite URL for skip the "index.cfm" part.
 
 ## Rendering Parameters 
 
-### viewsPath = '../viewing/views/
+### viewsPath = '/viewing/views/
 Path for views files
 
-### layoutsPath = '../viewing/layouts/'
+### layoutsPath = '/viewing/layouts/'
 Path for layouts files
 
-### widgetsPath = '../viewing/widgets/'
+### widgetsPath = '/viewing/widgets/'
 Path for widgets files
 
 .    
@@ -31,7 +31,7 @@ Path for widgets files
 ## Object name parameters
 
 ### render = 'RenderBase'
-Render object, Base.Render.cfc
+Render object, cffwk.base.Render.cfc
 
 ### defaultController = 'DefaultCtrl'
 Default controller called when no controller is specified on route.    
@@ -53,19 +53,19 @@ Enable authentication part of cfFramework
 Humm well, the login uri I guess
 
 ### sessionUserDAO = 'UserDAO'
-The User DAO Object (must implements base.model.users.io.UserDAOInterface)
+The User DAO Object (must implements cffwk.model.users.io.UserDAOInterface)
 
 ### sessionUserBean = 'User'
-The User bean (must implements base.model.users.UserInterface)
+The User bean (must implements cffwk.model.users.UserInterface)
 
 ### sessionProfilBean = 'Profil'
-The User Profil Bean (must implements base.model.users.ProfilInterface)
+The User Profil Bean (must implements cffwk.model.users.ProfilInterface)
 
 .    
 
 ## IOC Parameter
 
-### beanFactory = 'base.ext.ioc'
+### beanFactory = 'cffwk.ext.ioc'
 The IOC bean ([DI/1 writed by Sean Corfield](https://github.com/framework-one/di1) at this time)
 
 ### iocPath = '/base,/controllers,/helpers,/model,/services'
