@@ -20,10 +20,10 @@ Remember that the environment is only setup once at startup and never change (un
 ### Define Environments
 You must define a rule (or more) for detecting your environment (by default is "debug"). 
 
-    addEnvRule( new base.conf.elements.SimpleEnvRule(hostname = 'localhost', name = 'debug') );
-    addEnvRule( new base.conf.elements.SimpleEnvRule(ip = 'x.x.x.x', name = 'debug') );
+    addEnvRule( new cffwk.base.conf.elements.SimpleEnvRule(hostname = 'localhost', name = 'debug') );
+    addEnvRule( new cffwk.base.conf.elements.SimpleEnvRule(ip = 'x.x.x.x', name = 'debug') );
 
-Rules must be a implementation of "base.conf.elements.EnvRuleInterface", so you can use SimpleEnvRule of cfFramework or create your own.   
+Rules must be a implementation of "cffwk.base.conf.elements.EnvRuleInterface", so you can use SimpleEnvRule of cfFramework or create your own.   
 SimpleEnvRule must be initiated with a name and a hostname or an ip.
 
 
@@ -40,11 +40,11 @@ A context is a name determined by some (http) resquest rules. So it will be rede
 
 ### Configure contexts
 You can add a context just by adding a rule with the addContextRule funtion on Application.cfc.    
-ContextRule must be an implementation of "base.conf.elements.ContextRuleInterface" so you can use SimpleContextRule of cfFramework or write your own rule(s).    
+ContextRule must be an implementation of "cffwk.base.conf.elements.ContextRuleInterface" so you can use SimpleContextRule of cfFramework or write your own rule(s).    
 SimpleContextRule expect a name and a hostname or an uri to work.    
 
-    addContextRule( new base.conf.elements.SimpleContextRule(hostname = 'cfframework.local', name = 'full') );
-    addContextRule( new base.conf.elements.SimpleContextRule(hostname = 'cfw.local', name = 'short') );
+    addContextRule( new cffwk.base.conf.elements.SimpleContextRule(hostname = 'cfframework.local', name = 'full') );
+    addContextRule( new cffwk.base.conf.elements.SimpleContextRule(hostname = 'cfw.local', name = 'short') );
 
 
 ## Routes
