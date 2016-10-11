@@ -2,13 +2,19 @@
 ## Main functions
 
 ### get(paramName)
-get a Parameter from configuration
+get a Parameter from configuration    
 
 ### getContext()
-get the current context from configuration
+get the current context from configuration    
+
+### getSession()
+get the current session object    
+
+### getHttpRequest()
+get the current HttpRequest object    
 
 ### getUrl(routeId, args)
-get and build an URL by routeID with args parameters on URL
+get and build an URL by routeID with args parameters on URL    
 
 .    
 
