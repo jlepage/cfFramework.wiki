@@ -4,6 +4,9 @@
 ### getContext()
 Get the current context of the request (see [Main concepts section](Main-concepts))
 
+### getSession()
+Get the current (cffwk) Session object 
+
 ### getRequest()
 Get the current HttpRequest object
 
