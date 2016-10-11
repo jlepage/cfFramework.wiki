@@ -12,3 +12,5 @@
 
 [Roadmap of cfFramework](Roadmap)   
 [Feedbacks & troubles](Feedbacks-&-troubles)   
+ 
+[Install < v0.11](Install-before-v0.11)  
